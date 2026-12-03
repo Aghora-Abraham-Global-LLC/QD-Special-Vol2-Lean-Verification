@@ -1,0 +1,11 @@
+name = "qd_vol2_lean"
+version = "0.1.0"
+defaultTargets = ["QdVol2Core", "qd_vol2_audit"]
+
+[[lean_lib]]
+name = "QdVol2Core"
+
+[[lean_exe]]
+name = "qd_vol2_audit"
+root = "QdVol2Audit"
+supportInterpreter = true

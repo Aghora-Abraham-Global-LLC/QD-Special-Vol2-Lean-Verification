@@ -1,0 +1,17 @@
+{
+  "title": "Quantum Dilaton Special Series Vol. II -- Lean 4.36.0 Formal Verification Archive",
+  "description": "Mathlib-free Lean 4.36.0 / Lake 5.0 (QdVol2Core + QdVol2Audit) standalone formal verification archive for Quantum Dilaton Special Series Volume II (v1.5-Dilaton-Cleared). 31/31 KERNEL_ONLY (0 sorry, 0 native_decide, 0 SAT_LRAT_CERT).",
+  "upload_type": "software",
+  "license": "CC-BY-4.0",
+  "creators": [
+    {
+      "name": "Ghulam-e-Shah-e-Unmani, Arya Arunachala Ananda",
+      "affiliation": "BhutaDamaraSena R&D Labs, Aghora Abraham Global LLC, Albuquerque, NM, USA"
+    }
+  ],
+  "related_identifiers": [
+    { "identifier": "10.5281/zenodo.24681509", "relation": "isSupplementTo", "resource_type": "publication-preprint" },
+    { "identifier": "10.5281/zenodo.24768834", "relation": "isSupplementTo", "resource_type": "software" }
+  ],
+  "keywords": ["Lean 4.36.0", "Lake 5.0", "Double-Double Precision", "Quantum Extremal Surface", "Mirzakhani Weil-Petersson Volumes", "Eynard-Orantin Topological Recursion", "JT Gravity"]
+}

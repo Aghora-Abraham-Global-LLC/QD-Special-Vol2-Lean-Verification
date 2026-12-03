@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+title: "Quantum Dilaton Special Series Vol. II -- Lean 4.36.0 Formal Verification Archive"
+message: "Please cite this verification archive alongside the Quantum Dilaton Special Series Vol. II preprint and companion software."
+type: software
+authors:
+  - family-names: "Ghulam-e-Shah-e-Unmani"
+    given-names: "Arya Arunachala Ananda"
+    affiliation: "BhutaDamaraSena R&D Labs, Aghora Abraham Global LLC"
+license: CC-BY-4.0
+references:
+  - type: article
+    title: "All-Genus Eynard-Orantin Recursion and Multi-Interval Quantum Extremal Surface Bifurcations in Double-Double Precision"
+    doi: "10.5281/zenodo.24681509"
+  - type: software
+    title: "Quantum Dilaton Special Series Vol. II Companion Software"
+    doi: "10.5281/zenodo.24768834"
